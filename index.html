@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dabur Couture — Fashion Design & Styling</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar" id="topbar">
+      <div class="container nav-container">
+        <a href="#home" class="logo" aria-label="Dabur Couture">Dabur Couture</a>
+        <nav class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#collections">Collections</a>
+          <a href="#about">About</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#booking">Booking</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div class="overlay-nav" id="overlayNav" aria-hidden="true">
+        <div class="overlay-inner">
+          <a href="#home">Home</a>
+          <a href="#collections">Collections</a>
+          <a href="#about">About</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#booking">Booking</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-layer"></div>
+        <div class="container hero-content reveal">
+          <div class="hero-copy">
+            <span class="eyebrow">African Luxury Editorial</span>
+            <h1>Where Heritage Meets Haute Couture</h1>
+            <p>Crafting elevated narratives in tailored corporate wear, bold African statements, and curated street style.</p>
+            <div class="hero-actions">
+              <a href="#collections" class="btn btn-primary">Explore Collections</a>
+              <a href="#booking" class="btn btn-secondary">Book a Styling Session</a>
+            </div>
+          </div>
+          <div class="hero-logo reveal-logo">Dabur<span> Couture</span></div>
+        </div>
+      </section>
+
+      <section class="collections section" id="collections">
+        <div class="container section-heading reveal">
+          <span class="section-tag">Collections</span>
+          <h2>Signature Lines for Every Iconic Moment</h2>
+        </div>
+        <div class="collection-grid">
+          <article class="collection-card reveal" data-collection="Corporate">
+            <div class="card-visual corporate"></div>
+            <div class="card-copy">
+              <p class="card-label">Corporate Wears</p>
+              <h3>Power dressing for the executive era</h3>
+              <p>Sharp tailoring, modern silhouettes, polished confidence for boardrooms and beyond.</p>
+              <button class="btn btn-ghost" data-target="corporate">View Collection</button>
+            </div>
+            <div class="card-tagline">Executive elegance in every stitch.</div>
+          </article>
+          <article class="collection-card reveal" data-collection="African">
+            <div class="card-visual african"></div>
+            <div class="card-copy">
+              <p class="card-label">African Wears</p>
+              <h3>Rich prints for heritage-forward wardrobes</h3>
+              <p>Vibrant Ankara, Aso-Oke and Adire fused with couture refinement.</p>
+              <button class="btn btn-ghost" data-target="african">View Collection</button>
+            </div>
+            <div class="card-tagline">Culture, colour and couture.</div>
+          </article>
+          <article class="collection-card reveal" data-collection="Street">
+            <div class="card-visual street"></div>
+            <div class="card-copy">
+              <p class="card-label">Street Wears</p>
+              <h3>Urban edge shaped by Lagos energy</h3>
+              <p>Statement silhouettes, layered texture, and bold attitude for the new generation.</p>
+              <button class="btn btn-ghost" data-target="street">View Collection</button>
+            </div>
+            <div class="card-tagline">Street-ready luxury with soul.</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="lookbook section" aria-label="Current season lookbook">
+        <div class="container section-heading reveal">
+          <span class="section-tag">Current Season — SS 2025</span>
+          <h2>Featured Lookbook Strip</h2>
+        </div>
+        <div class="marquee-wrap reveal" id="marqueeWrap">
+          <div class="marquee" id="marquee">
+            <div class="marquee-item">Tailored Suede Blazer</div>
+            <div class="marquee-item">Ankara Maxi Gown</div>
+            <div class="marquee-item">Leather Track Set</div>
+            <div class="marquee-item">Gold Accent Jumpsuit</div>
+            <div class="marquee-item">Sculpted Peplum Coat</div>
+            <div class="marquee-item">Textured Obi Pants</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="container about-grid">
+          <div class="about-image reveal"></div>
+          <div class="about-copy reveal">
+            <span class="section-tag">About</span>
+            <h2>We don't just dress you. We tell your story.</h2>
+            <p>Dabur Couture blends Lagos atelier craft with editorial heritage. Each look is designed to express identity, celebrate culture and elevate confidence through bespoke details and premium finishes.</p>
+            <div class="values-list">
+              <div class="value-card">
+                <div class="value-icon">✦</div>
+                <h3>Craftsmanship</h3>
+                <p>Impeccable tailoring and premium fabric sourcing.</p>
+              </div>
+              <div class="value-card">
+                <div class="value-icon">⚜</div>
+                <h3>Culture</h3>
+                <p>Designs grounded in African heritage and modern luxury.</p>
+              </div>
+              <div class="value-card">
+                <div class="value-icon">★</div>
+                <h3>Confidence</h3>
+                <p>Personal styling that empowers every client moment.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking section" id="booking">
+        <div class="container section-heading reveal">
+          <span class="section-tag">Booking</span>
+          <h2>Request a Personal Styling Appointment</h2>
+        </div>
+        <form class="booking-form reveal" id="bookingForm" novalidate>
+          <div class="form-grid">
+            <label class="form-field">
+              <span>Full Name</span>
+              <input type="text" name="name" id="name" required placeholder="Amina Oladipo" />
+              <small class="error-message"></small>
+            </label>
+            <label class="form-field">
+              <span>Email</span>
+              <input type="email" name="email" id="email" required placeholder="amina@example.com" />
+              <small class="error-message"></small>
+            </label>
+            <label class="form-field">
+              <span>Phone</span>
+              <div class="phone-field">
+                <span class="prefix">+234</span>
+                <input type="tel" name="phone" id="phone" required placeholder="801 234 5678" maxlength="14" />
+              </div>
+              <small class="error-message"></small>
+            </label>
+            <label class="form-field">
+              <span>Service Type</span>
+              <select name="service" id="service" required>
+                <option value="">Select service</option>
+                <option>Corporate Styling</option>
+                <option>African Wear Consultation</option>
+                <option>Streetwear Fitting</option>
+                <option>Custom Design</option>
+              </select>
+              <small class="error-message"></small>
+            </label>
+            <label class="form-field">
+              <span>Preferred Date</span>
+              <input type="date" name="date" id="date" required />
+              <small class="error-message"></small>
+            </label>
+            <label class="form-field message-field">
+              <span>Message</span>
+              <textarea name="message" id="message" rows="4" required placeholder="Tell us about your dream look..."></textarea>
+              <small class="error-message"></small>
+            </label>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Request</button>
+        </form>
+      </section>
+
+      <section class="gallery section" id="gallery">
+        <div class="container section-heading reveal">
+          <span class="section-tag">Gallery</span>
+          <h2>Lookbook Grid</h2>
+        </div>
+        <div class="gallery-controls reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="Corporate">Corporate</button>
+          <button class="filter-btn" data-filter="African">African</button>
+          <button class="filter-btn" data-filter="Street">Street</button>
+        </div>
+        <div class="masonry-grid reveal" id="galleryGrid">
+          <div class="gallery-item corporate" data-label="Sculpted Suit">Sculpted Suit</div>
+          <div class="gallery-item african" data-label="Adire Wrap">Adire Wrap</div>
+          <div class="gallery-item street" data-label="Layered Bomber">Layered Bomber</div>
+          <div class="gallery-item african" data-label="Ankara Gown">Ankara Gown</div>
+          <div class="gallery-item corporate" data-label="Power Tailcoat">Power Tailcoat</div>
+          <div class="gallery-item street" data-label="Urban Kente Hoodie">Urban Kente Hoodie</div>
+          <div class="gallery-item african" data-label="Beaded Jacket">Beaded Jacket</div>
+          <div class="gallery-item corporate" data-label="Executive Dress">Executive Dress</div>
+        </div>
+      </section>
+
+      <section class="testimonials section" id="testimonials">
+        <div class="container section-heading reveal">
+          <span class="section-tag">Testimonials</span>
+          <h2>What Clients Are Saying</h2>
+        </div>
+        <div class="testimonial-shell reveal" id="testimonialShell">
+          <div class="testimonial-slide active">
+            <p>"Dabur Couture understood my vision and made me feel powerful in every meeting."</p>
+            <span>Chika N., Lagos — Corporate Styling</span>
+          </div>
+          <div class="testimonial-slide">
+            <p>"The African wear consultation was a celebration of heritage and elegance."</p>
+            <span>Fatima A., Abuja — African Wear Consultation</span>
+          </div>
+          <div class="testimonial-slide">
+            <p>"My streetwear fitting captured the energy of Lagos in a luxury package."</p>
+            <span>David O., Port Harcourt — Streetwear Fitting</span>
+          </div>
+          <div class="testimonial-slide">
+            <p>"Every detail felt intentional, from the fabric to the final look."</p>
+            <span>Grace K., Accra — Custom Design</span>
+          </div>
+        </div>
+        <div class="testimonial-controls reveal">
+          <button class="btn btn-ghost" id="prevTestimonial">Prev</button>
+          <button class="btn btn-ghost" id="nextTestimonial">Next</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section" id="contact">
+      <div class="container footer-grid reveal">
+        <div>
+          <a href="#home" class="footer-logo">Dabur Couture</a>
+          <p>Curating contemporary African luxury for every modern wardrobe.</p>
+          <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">WhatsApp</a>
+            <a href="#">TikTok</a>
+            <a href="#">Facebook</a>
+          </div>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <a href="#home">Home</a>
+          <a href="#collections">Collections</a>
+          <a href="#about">About</a>
+        </div>
+        <div>
+          <h3>Services</h3>
+          <a href="#booking">Styling</a>
+          <a href="#gallery">Lookbook</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>Lagos Atelier, Victoria Island</p>
+          <p>hello@daburcouture.ng</p>
+          <p>+234 812 345 6789</p>
+        </div>
+      </div>
+      <div class="footer-bar reveal">
+        <p>© 2026 Dabur Couture. Made with ♥ in Lagos.</p>
+      </div>
+    </footer>
+  </div>
+
+  <div class="modal" id="collectionModal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close-modal" id="closeModal" aria-label="Close modal">×</button>
+      <h2 id="modalTitle">Collection</h2>
+      <div class="modal-grid" id="modalGrid"></div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close-modal" id="closeLightbox" aria-label="Close lightbox">×</button>
+    <div class="lightbox-panel" id="lightboxPanel"></div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
